@@ -149,7 +149,7 @@ Use my project README template to document it like a professional would: [Get th
 - [Connect](sections/03-AdvancedSkills.md#connect)
   - [REST APIs](sections/03-AdvancedSkills.md#rest-apis)
     - [API Design](sections/03-AdvancedSkills.md#api-design)
-    - [Implemenation Frameworks](sections/03-AdvancedSkills.md#implementation-frameworks)
+    - [Implementation Frameworks](sections/03-AdvancedSkills.md#implementation-frameworks)
     - [Security](sections/03-AdvancedSkills.md#security)
   - [Apache Nifi](sections/03-AdvancedSkills.md#apache-nifi)
   - [Logstash](sections/03-AdvancedSkills.md#logstash)
