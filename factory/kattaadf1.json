@@ -1,0 +1,15 @@
+{
+	"name": "kattaadf1",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ec9a5e09-219e-484b-bd4f-da301335d344",
+		"tenantId": "e0f41be0-ecb9-4c3a-b2ef-27d24837d3e6"
+	}
+}
